@@ -1,0 +1,222 @@
+C:\ISA Assignment\ISA\ISA\bin\Debug\net8.0-windows\ISA.exe
+C:\ISA Assignment\ISA\ISA\bin\Debug\net8.0-windows\ISA.deps.json
+C:\ISA Assignment\ISA\ISA\bin\Debug\net8.0-windows\ISA.runtimeconfig.json
+C:\ISA Assignment\ISA\ISA\bin\Debug\net8.0-windows\ISA.dll
+C:\ISA Assignment\ISA\ISA\bin\Debug\net8.0-windows\ISA.pdb
+C:\ISA Assignment\ISA\ISA\bin\Debug\net8.0-windows\Azure.Core.dll
+C:\ISA Assignment\ISA\ISA\bin\Debug\net8.0-windows\Azure.Identity.dll
+C:\ISA Assignment\ISA\ISA\bin\Debug\net8.0-windows\Microsoft.Bcl.AsyncInterfaces.dll
+C:\ISA Assignment\ISA\ISA\bin\Debug\net8.0-windows\Microsoft.Bcl.Cryptography.dll
+C:\ISA Assignment\ISA\ISA\bin\Debug\net8.0-windows\Microsoft.Data.SqlClient.dll
+C:\ISA Assignment\ISA\ISA\bin\Debug\net8.0-windows\Microsoft.Extensions.Caching.Abstractions.dll
+C:\ISA Assignment\ISA\ISA\bin\Debug\net8.0-windows\Microsoft.Extensions.Caching.Memory.dll
+C:\ISA Assignment\ISA\ISA\bin\Debug\net8.0-windows\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+C:\ISA Assignment\ISA\ISA\bin\Debug\net8.0-windows\Microsoft.Extensions.Logging.Abstractions.dll
+C:\ISA Assignment\ISA\ISA\bin\Debug\net8.0-windows\Microsoft.Extensions.Options.dll
+C:\ISA Assignment\ISA\ISA\bin\Debug\net8.0-windows\Microsoft.Extensions.Primitives.dll
+C:\ISA Assignment\ISA\ISA\bin\Debug\net8.0-windows\Microsoft.Identity.Client.dll
+C:\ISA Assignment\ISA\ISA\bin\Debug\net8.0-windows\Microsoft.Identity.Client.Extensions.Msal.dll
+C:\ISA Assignment\ISA\ISA\bin\Debug\net8.0-windows\Microsoft.IdentityModel.Abstractions.dll
+C:\ISA Assignment\ISA\ISA\bin\Debug\net8.0-windows\Microsoft.IdentityModel.JsonWebTokens.dll
+C:\ISA Assignment\ISA\ISA\bin\Debug\net8.0-windows\Microsoft.IdentityModel.Logging.dll
+C:\ISA Assignment\ISA\ISA\bin\Debug\net8.0-windows\Microsoft.IdentityModel.Protocols.dll
+C:\ISA Assignment\ISA\ISA\bin\Debug\net8.0-windows\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+C:\ISA Assignment\ISA\ISA\bin\Debug\net8.0-windows\Microsoft.IdentityModel.Tokens.dll
+C:\ISA Assignment\ISA\ISA\bin\Debug\net8.0-windows\Microsoft.SqlServer.Server.dll
+C:\ISA Assignment\ISA\ISA\bin\Debug\net8.0-windows\System.ClientModel.dll
+C:\ISA Assignment\ISA\ISA\bin\Debug\net8.0-windows\System.Configuration.ConfigurationManager.dll
+C:\ISA Assignment\ISA\ISA\bin\Debug\net8.0-windows\System.Diagnostics.EventLog.dll
+C:\ISA Assignment\ISA\ISA\bin\Debug\net8.0-windows\System.IdentityModel.Tokens.Jwt.dll
+C:\ISA Assignment\ISA\ISA\bin\Debug\net8.0-windows\System.Memory.Data.dll
+C:\ISA Assignment\ISA\ISA\bin\Debug\net8.0-windows\System.Security.Cryptography.Pkcs.dll
+C:\ISA Assignment\ISA\ISA\bin\Debug\net8.0-windows\cs\Microsoft.Data.SqlClient.resources.dll
+C:\ISA Assignment\ISA\ISA\bin\Debug\net8.0-windows\de\Microsoft.Data.SqlClient.resources.dll
+C:\ISA Assignment\ISA\ISA\bin\Debug\net8.0-windows\es\Microsoft.Data.SqlClient.resources.dll
+C:\ISA Assignment\ISA\ISA\bin\Debug\net8.0-windows\fr\Microsoft.Data.SqlClient.resources.dll
+C:\ISA Assignment\ISA\ISA\bin\Debug\net8.0-windows\it\Microsoft.Data.SqlClient.resources.dll
+C:\ISA Assignment\ISA\ISA\bin\Debug\net8.0-windows\ja\Microsoft.Data.SqlClient.resources.dll
+C:\ISA Assignment\ISA\ISA\bin\Debug\net8.0-windows\ko\Microsoft.Data.SqlClient.resources.dll
+C:\ISA Assignment\ISA\ISA\bin\Debug\net8.0-windows\pl\Microsoft.Data.SqlClient.resources.dll
+C:\ISA Assignment\ISA\ISA\bin\Debug\net8.0-windows\pt-BR\Microsoft.Data.SqlClient.resources.dll
+C:\ISA Assignment\ISA\ISA\bin\Debug\net8.0-windows\ru\Microsoft.Data.SqlClient.resources.dll
+C:\ISA Assignment\ISA\ISA\bin\Debug\net8.0-windows\tr\Microsoft.Data.SqlClient.resources.dll
+C:\ISA Assignment\ISA\ISA\bin\Debug\net8.0-windows\zh-Hans\Microsoft.Data.SqlClient.resources.dll
+C:\ISA Assignment\ISA\ISA\bin\Debug\net8.0-windows\zh-Hant\Microsoft.Data.SqlClient.resources.dll
+C:\ISA Assignment\ISA\ISA\bin\Debug\net8.0-windows\runtimes\unix\lib\net8.0\Microsoft.Data.SqlClient.dll
+C:\ISA Assignment\ISA\ISA\bin\Debug\net8.0-windows\runtimes\win\lib\net8.0\Microsoft.Data.SqlClient.dll
+C:\ISA Assignment\ISA\ISA\bin\Debug\net8.0-windows\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.dll
+C:\ISA Assignment\ISA\ISA\bin\Debug\net8.0-windows\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll
+C:\ISA Assignment\ISA\ISA\bin\Debug\net8.0-windows\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
+C:\ISA Assignment\ISA\ISA\bin\Debug\net8.0-windows\runtimes\win\lib\net8.0\System.Diagnostics.EventLog.dll
+C:\ISA Assignment\ISA\ISA\bin\Debug\net8.0-windows\runtimes\win\lib\net8.0\System.Security.Cryptography.Pkcs.dll
+C:\ISA Assignment\ISA\ISA\obj\Debug\net8.0-windows\ISA.csproj.AssemblyReference.cache
+C:\ISA Assignment\ISA\ISA\obj\Debug\net8.0-windows\ISA.Form1.resources
+C:\ISA Assignment\ISA\ISA\obj\Debug\net8.0-windows\ISA.Form2.resources
+C:\ISA Assignment\ISA\ISA\obj\Debug\net8.0-windows\ISA.Form3.resources
+C:\ISA Assignment\ISA\ISA\obj\Debug\net8.0-windows\ISA.Form4.resources
+C:\ISA Assignment\ISA\ISA\obj\Debug\net8.0-windows\ISA.csproj.GenerateResource.cache
+C:\ISA Assignment\ISA\ISA\obj\Debug\net8.0-windows\ISA.GeneratedMSBuildEditorConfig.editorconfig
+C:\ISA Assignment\ISA\ISA\obj\Debug\net8.0-windows\ISA.AssemblyInfoInputs.cache
+C:\ISA Assignment\ISA\ISA\obj\Debug\net8.0-windows\ISA.AssemblyInfo.cs
+C:\ISA Assignment\ISA\ISA\obj\Debug\net8.0-windows\ISA.csproj.CoreCompileInputs.cache
+C:\ISA Assignment\ISA\ISA\obj\Debug\net8.0-windows\ISA.csproj.Up2Date
+C:\ISA Assignment\ISA\ISA\obj\Debug\net8.0-windows\ISA.dll
+C:\ISA Assignment\ISA\ISA\obj\Debug\net8.0-windows\refint\ISA.dll
+C:\ISA Assignment\ISA\ISA\obj\Debug\net8.0-windows\ISA.pdb
+C:\ISA Assignment\ISA\ISA\obj\Debug\net8.0-windows\ISA.genruntimeconfig.cache
+C:\ISA Assignment\ISA\ISA\obj\Debug\net8.0-windows\ref\ISA.dll
+C:\Users\LENOVO\OneDrive - Royal University of Phnom Penh\Desktop\Lab\ISA\ISA\obj\Debug\net8.0-windows\ISA.csproj.AssemblyReference.cache
+C:\Users\LENOVO\OneDrive - Royal University of Phnom Penh\Desktop\Lab\ISA\ISA\obj\Debug\net8.0-windows\ISA.FrmCustomer.resources
+C:\Users\LENOVO\OneDrive - Royal University of Phnom Penh\Desktop\Lab\ISA\ISA\obj\Debug\net8.0-windows\ISA.FrmImportDetail.resources
+C:\Users\LENOVO\OneDrive - Royal University of Phnom Penh\Desktop\Lab\ISA\ISA\obj\Debug\net8.0-windows\ISA.FrmInvoiceDetail.resources
+C:\Users\LENOVO\OneDrive - Royal University of Phnom Penh\Desktop\Lab\ISA\ISA\obj\Debug\net8.0-windows\ISA.FrmProduct.resources
+C:\Users\LENOVO\OneDrive - Royal University of Phnom Penh\Desktop\Lab\ISA\ISA\obj\Debug\net8.0-windows\ISA.FrmStaff.resources
+C:\Users\LENOVO\OneDrive - Royal University of Phnom Penh\Desktop\Lab\ISA\ISA\obj\Debug\net8.0-windows\ISA.FrmSupplier.resources
+C:\Users\LENOVO\OneDrive - Royal University of Phnom Penh\Desktop\Lab\ISA\ISA\obj\Debug\net8.0-windows\ISA.csproj.GenerateResource.cache
+C:\Users\LENOVO\OneDrive - Royal University of Phnom Penh\Desktop\Lab\ISA\ISA\obj\Debug\net8.0-windows\ISA.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\LENOVO\OneDrive - Royal University of Phnom Penh\Desktop\Lab\ISA\ISA\obj\Debug\net8.0-windows\ISA.AssemblyInfoInputs.cache
+C:\Users\LENOVO\OneDrive - Royal University of Phnom Penh\Desktop\Lab\ISA\ISA\obj\Debug\net8.0-windows\ISA.AssemblyInfo.cs
+C:\Users\LENOVO\OneDrive - Royal University of Phnom Penh\Desktop\Lab\ISA\ISA\obj\Debug\net8.0-windows\ISA.csproj.CoreCompileInputs.cache
+C:\ISA Assignment\VSD\ISA\bin\Debug\net8.0-windows\ISA.exe
+C:\ISA Assignment\VSD\ISA\bin\Debug\net8.0-windows\ISA.dll
+C:\ISA Assignment\VSD\ISA\bin\Debug\net8.0-windows\Microsoft.SqlServer.Server.dll
+C:\ISA Assignment\VSD\ISA\bin\Debug\net8.0-windows\runtimes\win\lib\net8.0\Microsoft.Data.SqlClient.dll
+C:\ISA Assignment\VSD\ISA\bin\Debug\net8.0-windows\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll
+C:\ISA Assignment\VSD\ISA\bin\Debug\net8.0-windows\ISA.deps.json
+C:\ISA Assignment\VSD\ISA\bin\Debug\net8.0-windows\ISA.runtimeconfig.json
+C:\ISA Assignment\VSD\ISA\bin\Debug\net8.0-windows\ISA.pdb
+C:\ISA Assignment\VSD\ISA\bin\Debug\net8.0-windows\Azure.Core.dll
+C:\ISA Assignment\VSD\ISA\bin\Debug\net8.0-windows\Azure.Identity.dll
+C:\ISA Assignment\VSD\ISA\bin\Debug\net8.0-windows\Microsoft.Bcl.AsyncInterfaces.dll
+C:\ISA Assignment\VSD\ISA\bin\Debug\net8.0-windows\Microsoft.Bcl.Cryptography.dll
+C:\ISA Assignment\VSD\ISA\bin\Debug\net8.0-windows\Microsoft.Data.SqlClient.dll
+C:\ISA Assignment\VSD\ISA\bin\Debug\net8.0-windows\Microsoft.Extensions.Caching.Abstractions.dll
+C:\ISA Assignment\VSD\ISA\bin\Debug\net8.0-windows\Microsoft.Extensions.Caching.Memory.dll
+C:\ISA Assignment\VSD\ISA\bin\Debug\net8.0-windows\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+C:\ISA Assignment\VSD\ISA\bin\Debug\net8.0-windows\Microsoft.Extensions.Logging.Abstractions.dll
+C:\ISA Assignment\VSD\ISA\bin\Debug\net8.0-windows\Microsoft.Extensions.Options.dll
+C:\ISA Assignment\VSD\ISA\bin\Debug\net8.0-windows\Microsoft.Extensions.Primitives.dll
+C:\ISA Assignment\VSD\ISA\bin\Debug\net8.0-windows\Microsoft.Identity.Client.dll
+C:\ISA Assignment\VSD\ISA\bin\Debug\net8.0-windows\Microsoft.Identity.Client.Extensions.Msal.dll
+C:\ISA Assignment\VSD\ISA\bin\Debug\net8.0-windows\Microsoft.IdentityModel.Abstractions.dll
+C:\ISA Assignment\VSD\ISA\bin\Debug\net8.0-windows\Microsoft.IdentityModel.JsonWebTokens.dll
+C:\ISA Assignment\VSD\ISA\bin\Debug\net8.0-windows\Microsoft.IdentityModel.Logging.dll
+C:\ISA Assignment\VSD\ISA\bin\Debug\net8.0-windows\Microsoft.IdentityModel.Protocols.dll
+C:\ISA Assignment\VSD\ISA\bin\Debug\net8.0-windows\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+C:\ISA Assignment\VSD\ISA\bin\Debug\net8.0-windows\Microsoft.IdentityModel.Tokens.dll
+C:\ISA Assignment\VSD\ISA\bin\Debug\net8.0-windows\System.ClientModel.dll
+C:\ISA Assignment\VSD\ISA\bin\Debug\net8.0-windows\System.Configuration.ConfigurationManager.dll
+C:\ISA Assignment\VSD\ISA\bin\Debug\net8.0-windows\System.Diagnostics.EventLog.dll
+C:\ISA Assignment\VSD\ISA\bin\Debug\net8.0-windows\System.IdentityModel.Tokens.Jwt.dll
+C:\ISA Assignment\VSD\ISA\bin\Debug\net8.0-windows\System.Memory.Data.dll
+C:\ISA Assignment\VSD\ISA\bin\Debug\net8.0-windows\System.Security.Cryptography.Pkcs.dll
+C:\ISA Assignment\VSD\ISA\bin\Debug\net8.0-windows\cs\Microsoft.Data.SqlClient.resources.dll
+C:\ISA Assignment\VSD\ISA\bin\Debug\net8.0-windows\de\Microsoft.Data.SqlClient.resources.dll
+C:\ISA Assignment\VSD\ISA\bin\Debug\net8.0-windows\es\Microsoft.Data.SqlClient.resources.dll
+C:\ISA Assignment\VSD\ISA\bin\Debug\net8.0-windows\fr\Microsoft.Data.SqlClient.resources.dll
+C:\ISA Assignment\VSD\ISA\bin\Debug\net8.0-windows\it\Microsoft.Data.SqlClient.resources.dll
+C:\ISA Assignment\VSD\ISA\bin\Debug\net8.0-windows\ja\Microsoft.Data.SqlClient.resources.dll
+C:\ISA Assignment\VSD\ISA\bin\Debug\net8.0-windows\ko\Microsoft.Data.SqlClient.resources.dll
+C:\ISA Assignment\VSD\ISA\bin\Debug\net8.0-windows\pl\Microsoft.Data.SqlClient.resources.dll
+C:\ISA Assignment\VSD\ISA\bin\Debug\net8.0-windows\pt-BR\Microsoft.Data.SqlClient.resources.dll
+C:\ISA Assignment\VSD\ISA\bin\Debug\net8.0-windows\ru\Microsoft.Data.SqlClient.resources.dll
+C:\ISA Assignment\VSD\ISA\bin\Debug\net8.0-windows\tr\Microsoft.Data.SqlClient.resources.dll
+C:\ISA Assignment\VSD\ISA\bin\Debug\net8.0-windows\zh-Hans\Microsoft.Data.SqlClient.resources.dll
+C:\ISA Assignment\VSD\ISA\bin\Debug\net8.0-windows\zh-Hant\Microsoft.Data.SqlClient.resources.dll
+C:\ISA Assignment\VSD\ISA\bin\Debug\net8.0-windows\runtimes\unix\lib\net8.0\Microsoft.Data.SqlClient.dll
+C:\ISA Assignment\VSD\ISA\bin\Debug\net8.0-windows\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.dll
+C:\ISA Assignment\VSD\ISA\bin\Debug\net8.0-windows\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
+C:\ISA Assignment\VSD\ISA\bin\Debug\net8.0-windows\runtimes\win\lib\net8.0\System.Diagnostics.EventLog.dll
+C:\ISA Assignment\VSD\ISA\bin\Debug\net8.0-windows\runtimes\win\lib\net8.0\System.Security.Cryptography.Pkcs.dll
+C:\ISA Assignment\VSD\ISA\obj\Debug\net8.0-windows\ISA.csproj.AssemblyReference.cache
+C:\ISA Assignment\VSD\ISA\obj\Debug\net8.0-windows\ISA.FrmCustomer.resources
+C:\ISA Assignment\VSD\ISA\obj\Debug\net8.0-windows\ISA.FrmImportDetail.resources
+C:\ISA Assignment\VSD\ISA\obj\Debug\net8.0-windows\ISA.FrmInvoiceDetail.resources
+C:\ISA Assignment\VSD\ISA\obj\Debug\net8.0-windows\ISA.FrmPayment.resources
+C:\ISA Assignment\VSD\ISA\obj\Debug\net8.0-windows\ISA.FrmProduct.resources
+C:\ISA Assignment\VSD\ISA\obj\Debug\net8.0-windows\ISA.FrmStaff.resources
+C:\ISA Assignment\VSD\ISA\obj\Debug\net8.0-windows\ISA.FrmSupplier.resources
+C:\ISA Assignment\VSD\ISA\obj\Debug\net8.0-windows\ISA.Properties.Resources.resources
+C:\ISA Assignment\VSD\ISA\obj\Debug\net8.0-windows\ISA.csproj.GenerateResource.cache
+C:\ISA Assignment\VSD\ISA\obj\Debug\net8.0-windows\ISA.GeneratedMSBuildEditorConfig.editorconfig
+C:\ISA Assignment\VSD\ISA\obj\Debug\net8.0-windows\ISA.AssemblyInfoInputs.cache
+C:\ISA Assignment\VSD\ISA\obj\Debug\net8.0-windows\ISA.AssemblyInfo.cs
+C:\ISA Assignment\VSD\ISA\obj\Debug\net8.0-windows\ISA.csproj.CoreCompileInputs.cache
+C:\ISA Assignment\VSD\ISA\obj\Debug\net8.0-windows\ISA.csproj.Up2Date
+C:\ISA Assignment\VSD\ISA\obj\Debug\net8.0-windows\ISA.dll
+C:\ISA Assignment\VSD\ISA\obj\Debug\net8.0-windows\refint\ISA.dll
+C:\ISA Assignment\VSD\ISA\obj\Debug\net8.0-windows\ISA.pdb
+C:\ISA Assignment\VSD\ISA\obj\Debug\net8.0-windows\ISA.genruntimeconfig.cache
+C:\ISA Assignment\VSD\ISA\obj\Debug\net8.0-windows\ref\ISA.dll
+D:\ISA\VSD\VSD\ISA\bin\Debug\net8.0-windows\ISA.exe
+D:\ISA\VSD\VSD\ISA\bin\Debug\net8.0-windows\ISA.deps.json
+D:\ISA\VSD\VSD\ISA\bin\Debug\net8.0-windows\ISA.runtimeconfig.json
+D:\ISA\VSD\VSD\ISA\bin\Debug\net8.0-windows\ISA.dll
+D:\ISA\VSD\VSD\ISA\bin\Debug\net8.0-windows\ISA.pdb
+D:\ISA\VSD\VSD\ISA\bin\Debug\net8.0-windows\Azure.Core.dll
+D:\ISA\VSD\VSD\ISA\bin\Debug\net8.0-windows\Azure.Identity.dll
+D:\ISA\VSD\VSD\ISA\bin\Debug\net8.0-windows\Microsoft.Bcl.AsyncInterfaces.dll
+D:\ISA\VSD\VSD\ISA\bin\Debug\net8.0-windows\Microsoft.Bcl.Cryptography.dll
+D:\ISA\VSD\VSD\ISA\bin\Debug\net8.0-windows\Microsoft.Data.SqlClient.dll
+D:\ISA\VSD\VSD\ISA\bin\Debug\net8.0-windows\Microsoft.Extensions.Caching.Abstractions.dll
+D:\ISA\VSD\VSD\ISA\bin\Debug\net8.0-windows\Microsoft.Extensions.Caching.Memory.dll
+D:\ISA\VSD\VSD\ISA\bin\Debug\net8.0-windows\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+D:\ISA\VSD\VSD\ISA\bin\Debug\net8.0-windows\Microsoft.Extensions.Logging.Abstractions.dll
+D:\ISA\VSD\VSD\ISA\bin\Debug\net8.0-windows\Microsoft.Extensions.Options.dll
+D:\ISA\VSD\VSD\ISA\bin\Debug\net8.0-windows\Microsoft.Extensions.Primitives.dll
+D:\ISA\VSD\VSD\ISA\bin\Debug\net8.0-windows\Microsoft.Identity.Client.dll
+D:\ISA\VSD\VSD\ISA\bin\Debug\net8.0-windows\Microsoft.Identity.Client.Extensions.Msal.dll
+D:\ISA\VSD\VSD\ISA\bin\Debug\net8.0-windows\Microsoft.IdentityModel.Abstractions.dll
+D:\ISA\VSD\VSD\ISA\bin\Debug\net8.0-windows\Microsoft.IdentityModel.JsonWebTokens.dll
+D:\ISA\VSD\VSD\ISA\bin\Debug\net8.0-windows\Microsoft.IdentityModel.Logging.dll
+D:\ISA\VSD\VSD\ISA\bin\Debug\net8.0-windows\Microsoft.IdentityModel.Protocols.dll
+D:\ISA\VSD\VSD\ISA\bin\Debug\net8.0-windows\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+D:\ISA\VSD\VSD\ISA\bin\Debug\net8.0-windows\Microsoft.IdentityModel.Tokens.dll
+D:\ISA\VSD\VSD\ISA\bin\Debug\net8.0-windows\Microsoft.SqlServer.Server.dll
+D:\ISA\VSD\VSD\ISA\bin\Debug\net8.0-windows\System.ClientModel.dll
+D:\ISA\VSD\VSD\ISA\bin\Debug\net8.0-windows\System.Configuration.ConfigurationManager.dll
+D:\ISA\VSD\VSD\ISA\bin\Debug\net8.0-windows\System.Diagnostics.EventLog.dll
+D:\ISA\VSD\VSD\ISA\bin\Debug\net8.0-windows\System.IdentityModel.Tokens.Jwt.dll
+D:\ISA\VSD\VSD\ISA\bin\Debug\net8.0-windows\System.Memory.Data.dll
+D:\ISA\VSD\VSD\ISA\bin\Debug\net8.0-windows\System.Security.Cryptography.Pkcs.dll
+D:\ISA\VSD\VSD\ISA\bin\Debug\net8.0-windows\cs\Microsoft.Data.SqlClient.resources.dll
+D:\ISA\VSD\VSD\ISA\bin\Debug\net8.0-windows\de\Microsoft.Data.SqlClient.resources.dll
+D:\ISA\VSD\VSD\ISA\bin\Debug\net8.0-windows\es\Microsoft.Data.SqlClient.resources.dll
+D:\ISA\VSD\VSD\ISA\bin\Debug\net8.0-windows\fr\Microsoft.Data.SqlClient.resources.dll
+D:\ISA\VSD\VSD\ISA\bin\Debug\net8.0-windows\it\Microsoft.Data.SqlClient.resources.dll
+D:\ISA\VSD\VSD\ISA\bin\Debug\net8.0-windows\ja\Microsoft.Data.SqlClient.resources.dll
+D:\ISA\VSD\VSD\ISA\bin\Debug\net8.0-windows\ko\Microsoft.Data.SqlClient.resources.dll
+D:\ISA\VSD\VSD\ISA\bin\Debug\net8.0-windows\pl\Microsoft.Data.SqlClient.resources.dll
+D:\ISA\VSD\VSD\ISA\bin\Debug\net8.0-windows\pt-BR\Microsoft.Data.SqlClient.resources.dll
+D:\ISA\VSD\VSD\ISA\bin\Debug\net8.0-windows\ru\Microsoft.Data.SqlClient.resources.dll
+D:\ISA\VSD\VSD\ISA\bin\Debug\net8.0-windows\tr\Microsoft.Data.SqlClient.resources.dll
+D:\ISA\VSD\VSD\ISA\bin\Debug\net8.0-windows\zh-Hans\Microsoft.Data.SqlClient.resources.dll
+D:\ISA\VSD\VSD\ISA\bin\Debug\net8.0-windows\zh-Hant\Microsoft.Data.SqlClient.resources.dll
+D:\ISA\VSD\VSD\ISA\bin\Debug\net8.0-windows\runtimes\unix\lib\net8.0\Microsoft.Data.SqlClient.dll
+D:\ISA\VSD\VSD\ISA\bin\Debug\net8.0-windows\runtimes\win\lib\net8.0\Microsoft.Data.SqlClient.dll
+D:\ISA\VSD\VSD\ISA\bin\Debug\net8.0-windows\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.dll
+D:\ISA\VSD\VSD\ISA\bin\Debug\net8.0-windows\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll
+D:\ISA\VSD\VSD\ISA\bin\Debug\net8.0-windows\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
+D:\ISA\VSD\VSD\ISA\bin\Debug\net8.0-windows\runtimes\win\lib\net8.0\System.Diagnostics.EventLog.dll
+D:\ISA\VSD\VSD\ISA\bin\Debug\net8.0-windows\runtimes\win\lib\net8.0\System.Security.Cryptography.Pkcs.dll
+D:\ISA\VSD\VSD\ISA\obj\Debug\net8.0-windows\ISA.csproj.AssemblyReference.cache
+D:\ISA\VSD\VSD\ISA\obj\Debug\net8.0-windows\ISA.Dashbord.resources
+D:\ISA\VSD\VSD\ISA\obj\Debug\net8.0-windows\ISA.FrmCustomer.resources
+D:\ISA\VSD\VSD\ISA\obj\Debug\net8.0-windows\ISA.FrmImportDetail.resources
+D:\ISA\VSD\VSD\ISA\obj\Debug\net8.0-windows\ISA.FrmInvoiceDetail.resources
+D:\ISA\VSD\VSD\ISA\obj\Debug\net8.0-windows\ISA.FrmPayment.resources
+D:\ISA\VSD\VSD\ISA\obj\Debug\net8.0-windows\ISA.FrmProduct.resources
+D:\ISA\VSD\VSD\ISA\obj\Debug\net8.0-windows\ISA.FrmStaff.resources
+D:\ISA\VSD\VSD\ISA\obj\Debug\net8.0-windows\ISA.FrmSupplier.resources
+D:\ISA\VSD\VSD\ISA\obj\Debug\net8.0-windows\ISA.Properties.Resources.resources
+D:\ISA\VSD\VSD\ISA\obj\Debug\net8.0-windows\ISA.csproj.GenerateResource.cache
+D:\ISA\VSD\VSD\ISA\obj\Debug\net8.0-windows\ISA.GeneratedMSBuildEditorConfig.editorconfig
+D:\ISA\VSD\VSD\ISA\obj\Debug\net8.0-windows\ISA.AssemblyInfoInputs.cache
+D:\ISA\VSD\VSD\ISA\obj\Debug\net8.0-windows\ISA.AssemblyInfo.cs
+D:\ISA\VSD\VSD\ISA\obj\Debug\net8.0-windows\ISA.csproj.CoreCompileInputs.cache
+D:\ISA\VSD\VSD\ISA\obj\Debug\net8.0-windows\ISA.csproj.Up2Date
+D:\ISA\VSD\VSD\ISA\obj\Debug\net8.0-windows\ISA.dll
+D:\ISA\VSD\VSD\ISA\obj\Debug\net8.0-windows\refint\ISA.dll
+D:\ISA\VSD\VSD\ISA\obj\Debug\net8.0-windows\ISA.pdb
+D:\ISA\VSD\VSD\ISA\obj\Debug\net8.0-windows\ISA.genruntimeconfig.cache
+D:\ISA\VSD\VSD\ISA\obj\Debug\net8.0-windows\ref\ISA.dll

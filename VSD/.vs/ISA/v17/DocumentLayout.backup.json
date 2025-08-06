@@ -1,0 +1,83 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\ISA\\VSD\\VSD\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{27BBF08B-28EA-42E5-913A-B619BD9FC660}|ISA\\ISA.csproj|d:\\isa\\vsd\\vsd\\isa\\dashbord.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{27BBF08B-28EA-42E5-913A-B619BD9FC660}|ISA\\ISA.csproj|solutionrelative:isa\\dashbord.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{27BBF08B-28EA-42E5-913A-B619BD9FC660}|ISA\\ISA.csproj|D:\\ISA\\VSD\\VSD\\isa\\frmpayment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{27BBF08B-28EA-42E5-913A-B619BD9FC660}|ISA\\ISA.csproj|solutionrelative:isa\\frmpayment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{27BBF08B-28EA-42E5-913A-B619BD9FC660}|ISA\\ISA.csproj|d:\\isa\\vsd\\vsd\\isa\\frmpayment.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{27BBF08B-28EA-42E5-913A-B619BD9FC660}|ISA\\ISA.csproj|solutionrelative:isa\\frmpayment.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{27BBF08B-28EA-42E5-913A-B619BD9FC660}|ISA\\ISA.csproj|d:\\isa\\vsd\\vsd\\isa\\frmpayment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{27BBF08B-28EA-42E5-913A-B619BD9FC660}|ISA\\ISA.csproj|solutionrelative:isa\\frmpayment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "FrmPayment.cs [Design]",
+              "DocumentMoniker": "D:\\ISA\\VSD\\VSD\\ISA\\FrmPayment.cs",
+              "RelativeDocumentMoniker": "ISA\\FrmPayment.cs",
+              "ToolTip": "D:\\ISA\\VSD\\VSD\\ISA\\FrmPayment.cs [Design]",
+              "RelativeToolTip": "ISA\\FrmPayment.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-02T15:56:57.501Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "FrmPayment.Designer.cs",
+              "DocumentMoniker": "D:\\ISA\\VSD\\VSD\\ISA\\FrmPayment.Designer.cs",
+              "RelativeDocumentMoniker": "ISA\\FrmPayment.Designer.cs",
+              "ToolTip": "D:\\ISA\\VSD\\VSD\\ISA\\FrmPayment.Designer.cs",
+              "RelativeToolTip": "ISA\\FrmPayment.Designer.cs",
+              "ViewState": "AgIAALEAAAAAAAAAAAAnwMIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-02T15:56:16.753Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "FrmPayment.cs",
+              "DocumentMoniker": "D:\\ISA\\VSD\\VSD\\ISA\\FrmPayment.cs",
+              "RelativeDocumentMoniker": "ISA\\FrmPayment.cs",
+              "ToolTip": "D:\\ISA\\VSD\\VSD\\ISA\\FrmPayment.cs",
+              "RelativeToolTip": "ISA\\FrmPayment.cs",
+              "ViewState": "AgIAAF0AAAAAAAAAAAAYwHkAAAAyAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-02T15:47:49.748Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Dashbord.cs [Design]",
+              "DocumentMoniker": "D:\\ISA\\VSD\\VSD\\ISA\\Dashbord.cs",
+              "RelativeDocumentMoniker": "ISA\\Dashbord.cs",
+              "ToolTip": "D:\\ISA\\VSD\\VSD\\ISA\\Dashbord.cs [Design]",
+              "RelativeToolTip": "ISA\\Dashbord.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-02T15:07:44.504Z",
+              "EditorCaption": " [Design]"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
